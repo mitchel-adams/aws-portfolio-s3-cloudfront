@@ -92,7 +92,7 @@ I’m **Mitch Adams**. I’m breaking into **cloud and cybersecurity** and build
 Long-term, I’m aiming for **Cloud Security Engineer** — this project is one step on that path.
 
 **Connect:**  
-[LinkedIn](https://www.linkedin.com/in/your-link) • [GitHub](https://github.com/mitchel-adams) • [Portfolio](https://your-portfolio-domain)
+[LinkedIn](https://www.linkedin.com/in/mitchelcadams) • [GitHub](https://github.com/mitchel-adams) • [Portfolio](https://mitchadams.dev)
 
 ---
 
